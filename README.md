@@ -1,5 +1,3 @@
-
-Basic form 
 <!DOCTYPE html>
 <html lang="en">
 <head>
